@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr582_dioViagensEstudoPadula.knowledge.PublicSiteSearchSource.1">
+  <componenttype>16</componenttype>
+  <description>Esta fonte de conhecimento pesquisa informações na Web encontradas no site https://visalist.io/pt/</description>
+  <iscustomizable>0</iscustomizable>
+  <name>https://visalist.io/pt/</name>
+  <parentbotid>
+    <schemaname>cr582_dioViagensEstudoPadula</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

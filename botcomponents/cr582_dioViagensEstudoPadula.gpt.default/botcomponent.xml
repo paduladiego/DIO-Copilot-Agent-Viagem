@@ -1,0 +1,12 @@
+<botcomponent schemaname="cr582_dioViagensEstudoPadula.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Checar vistos e para viagens no exterior
+</description>
+  <iscustomizable>0</iscustomizable>
+  <name>DIO Viagens - Estudo Padula</name>
+  <parentbotid>
+    <schemaname>cr582_dioViagensEstudoPadula</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

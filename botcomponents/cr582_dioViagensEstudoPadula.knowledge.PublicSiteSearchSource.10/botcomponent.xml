@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr582_dioViagensEstudoPadula.knowledge.PublicSiteSearchSource.10">
+  <componenttype>16</componenttype>
+  <description>Esta fonte de conhecimento pesquisa informações na Web encontradas no site https://ais.usvisa-info.com/pt-BR/</description>
+  <iscustomizable>0</iscustomizable>
+  <name>https://ais.usvisa-info.com/pt-BR/</name>
+  <parentbotid>
+    <schemaname>cr582_dioViagensEstudoPadula</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

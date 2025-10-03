@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr582_dioViagensEstudoPadula.gpt.SafeTravels">
+  <componenttype>15</componenttype>
+  <description>Provides answers to common travel questions and related health and safety guidelines.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Safe Travels</name>
+  <parentbotid>
+    <schemaname>cr582_dioViagensEstudoPadula</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
